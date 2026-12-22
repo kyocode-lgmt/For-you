@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A Little Something For You</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="lock">
+  <div class="card" id="card">
+    <h1 id="title">Enter PIN</h1>
+    <p id="msg">Type your 4-digit PIN</p>
+    <div class="boxes" id="boxes"></div>
+    <button class="go" id="go">Unlock</button>
+  </div>
+</div>
+
+<section class="screen" id="s-surprise">
+  <div class="banner">SURPRISE<span class="hat">🎉</span></div>
+  <div class="panel">
+    <div class="icons"><span>💐</span><span>🎁</span></div>
+    <p class="msg">I like you!</p>
+    <p class="msg">I made you a little something. It's small, but every word of it is true. Tap below to open.</p>
+  </div>
+  <button class="btn dark" data-go="menu">Open</button>
+</section>
+
+<section class="screen" id="s-menu">
+  <div class="banner">FOR YOU</div>
+  <div class="panel">
+    <p class="title">Click the disc to play song</p>
+    <button class="disc" id="disc" aria-label="Play or pause our song">
+      <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="98" fill="#111"/>
+        <g fill="none" stroke="#2a2a2a" stroke-width="1"><circle cx="100" cy="100" r="88"/><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="68"/><circle cx="100" cy="100" r="58"/><circle cx="100" cy="100" r="48"/></g>
+        <path d="M100 100 L170 40 A90 90 0 0 1 190 90Z" fill="#fff" opacity=".07"/>
+        <circle cx="100" cy="100" r="30" fill="#9db9e6"/><circle cx="100" cy="100" r="4" fill="#fff"/></svg>
+    </button>
+    <div class="song" id="song">♫ About You</div>
+  </div>
+  <div class="menu">
+    <button class="btn" data-go="letter">My letter to you</button>
+    <button class="btn" data-go="why">What I like about you</button>
+  </div>
+</section>
+
+<section class="screen" id="s-letter">
+  <div class="panel envwrap" id="closed">
+    <svg viewBox="0 0 300 190"><rect x="10" y="10" width="280" height="170" rx="4" fill="#2c4a95"/>
+      <path d="M10 10 L150 105 L290 10" fill="#27468f" stroke="#1d3573" stroke-width="2"/>
+      <path d="M10 180 L125 95 M290 180 L175 95" stroke="#1d3573" stroke-width="2" fill="none"/>
+      <circle cx="150" cy="100" r="20" fill="#b9c6d6" stroke="#8c9bb0" stroke-width="3"/><circle cx="150" cy="100" r="11" fill="none" stroke="#8c9bb0" stroke-width="2"/></svg>
+    <div class="hearts"></div>
+    <button class="btn small" id="openEnv">Tap to open</button>
+  </div>
+  <div id="opened" class="hide">
+    <div class="letterhead">MY LETTER<br>FOR YOU</div>
+    <div class="paper">📌<br>Hi! I just want to say na i like you. Grabe hindi ko akalain na magkakagusto ako sayo. I guess i just suddenly fell for you na hindi ko na realize.<br><br>Sorry kung ngayon ko lang nasabi. Natatakot kasi ako na baka ma-ruin yung friendship if ever i confessed my feelings. I'm sorry for lying when you asked me kung ikaw ba nasa repost ko. Hindi ko lang talaga kaya umamin noon, and i was afraid na baka iwasan mo ako after knowing how i feel.<br><br>umm, I dont have much else to say,but i'll continue to admire you, support you, and be your number one basher and supporter.</br><br>Thank you for being someone who unknowingly became special to me. <br>
+    <br>-Miguel</div>
+  </div>
+  <button class="btn dark back" data-go="menu">← Back</button>
+</section>
+
+<section class="screen" id="s-why">
+  <div class="navybox">
+    <p class="title">What I Like About You</p>
+    <div class="paper">
+      <ul class="why">
+        <li>Your smile</li><li>The way you make me laugh</li><li>Your patience</li><li>The way you make time</li><li>The way you care</li><li>Your silly side</li><li>Your determination</li><li>The way you listen</li><li>Your kindness</li>
+        <li class="last">Simply… because you're you.</li>
+        <li class="last">THANK YOU</li>
+      </ul>
+    </div>
+  </div>
+  <button class="btn dark back" data-go="menu">← Back</button>
+</section>
+
+<audio id="audio" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
